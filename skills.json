@@ -1,0 +1,37 @@
+[
+  {
+    "name": "HTML & CSS",
+    "percentage": 95,
+    "category": "Frontend"
+  },
+  {
+    "name": "JavaScript",
+    "percentage": 88,
+    "category": "Frontend"
+  },
+  {
+    "name": "React.js",
+    "percentage": 80,
+    "category": "Frontend"
+  },
+  {
+    "name": "Node.js",
+    "percentage": 75,
+    "category": "Backend"
+  },
+  {
+    "name": "PHP & MySQL",
+    "percentage": 70,
+    "category": "Backend"
+  },
+  {
+    "name": "Git & GitHub",
+    "percentage": 85,
+    "category": "Tools"
+  },
+  {
+    "name": "Figma",
+    "percentage": 65,
+    "category": "Tools"
+  }
+]
